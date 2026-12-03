@@ -1,0 +1,10 @@
+.git
+.git/**
+node_modules
+node_modules/**
+data
+data/**
+*.zip
+.env
+.env.*
+!.env.example

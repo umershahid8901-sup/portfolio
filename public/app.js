@@ -49,6 +49,9 @@ document.querySelectorAll('main section').forEach(s=>so.observe(s));
 // typing
 const T=['Aspiring AI Engineer','Machine Learning Developer','Python Developer'],el=$('#type');
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)el.textContent=T.join(' | ');else{let i=0,c=0,d=false;(function t(){const w=T[i];c+=d?-1:1;el.textContent=w.slice(0,c);if(!d&&c===w.length){d=true;return setTimeout(t,1400)}if(d&&c===0){d=false;i=(i+1)%T.length}setTimeout(t,d?35:70)})()}
+// avatar fallback: profile.webp is optional, show the initials avatar until a photo is added
+const avatar=$('.avatar');
+if(avatar){const fallback=()=>{if(!avatar.naturalWidth)avatar.src='avatar.svg'};avatar.addEventListener('error',fallback);if(avatar.complete)fallback()}
 window.addEventListener('load',()=>$('#loader').classList.add('off'));
 // contact
 $('#form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=$('#status'),b=$('#send');if(b.disabled)return;
