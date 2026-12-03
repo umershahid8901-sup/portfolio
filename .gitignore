@@ -6,3 +6,5 @@ data/*.sqlite-wal
 
 .server-*.log
 .vercel
+.vercel
+.env*
