@@ -1,5 +1,7 @@
 # Umer Shahid – Portfolio
 
+**Live:** https://umershahid.vercel.app
+
 Express backend + static frontend. Deploys to Vercel with zero configuration.
 
 ## Local setup
